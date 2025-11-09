@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard- GadgetProof</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="logo">Gadget<span>Proof</span></a>
+      </div>
+
+      <nav id="mainNav" class="nav-right">
+        <a href="index.html" class="nav-link ">Home</a>
+        <a href="marketplace.html" class="nav-link active">Market Place</a>
+        <a href="verify.html" class="nav-link ">Verify</a>
+        <a href="about-contact.html" class="nav-link">About</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <button class="hamburger" id="hamburgerBtn6" aria-label="menu">&#9776</button>
+      </nav>
+    </header>
+
+    <main class="dashboard-wrapper">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <h3>Dashboard</h3>
+          <label for="roleSelect">You are:</label>
+          <select id="roleSelect">
+            <option value="retailer">Retailer</option>
+            <option value="buyer">Buyer</option>
+          </select>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" data-section="overview" class="active">Overview</a>
+          <a href="#registerGadget" data-section="registerGadget">Register Gadget</a>
+          <a href="#postListing" data-section="postListing" >Post Gadget(MarketPlace)</a>
+          <a href="#myGadgets" data-section="myGadgets">My Gadgets</a>
+          <a href="#messages" data-section="messages">Messages</a>
+        </nav>
+         <div class="sidebar-bottom">
+        <button id="logoutBtn" class="btn btn-ghost">Logout</button>
+        </div>
+      </aside>
+
+      <section class="dashboard-main" id="dashboardMain" >
+
+        <div id="overview" class="panel active">
+          <h2>Overview</h2>
+          <div class="cards">
+
+            <div class="card-stats">
+              <h4>Total Registered Gadgets</h4>
+              <div id="statGadgets">0</div>
+            </div>
+
+            <div class="card-stats">
+              <h4>Total Retailers</h4>
+              <div id="statRetailers">0</div>
+            </div>
+
+            <div class="card-stats">
+              <h4>Total Buyers</h4>
+              <div id="statBuyers">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="registerGadget" class="panel">
+          <h2>Register a Gadget (Retailer)</h2>
+          <p>This form is for verified retailers to register sale & genrate a general receipt(demo).</p>
+
+          <form id="registerGadgetForm" class="form-stack">
+            <label>Retailer ID (Use your email)
+              <input type="email" id="rgRetailer" placeholder="retailer@example.com">
+            </label>
+
+             <label>Buyer Name
+              <input type="text" id="rgBuyerName" placeholder="Buyer full name">
+            </label>
+
+             <label>Buyer email / phone
+              <input type="text" id="rgBuyerContact" placeholder="buyer@example.com or +234...">
+            </label>
+
+             <label>Device (brand & model)
+              <input type="text" id="rgDevice" placeholder="e.g., Samsung A12">
+            </label>
+
+             <label>Serial / IMEI
+              <input type="text" id="rgImei" placeholder="Enter IMEI or Serial">
+            </label>
+
+             <label>Price (N)
+              <input type="number" id="rgPrice" placeholder="e.g., 750000">
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Register & Generate Receipts</button>
+              <button type="button" id="rgClear" class="btn btn-ghost ">Clear</button>
+            </div>
+          </form>
+
+          <div id="rgResult" class="muted"></div>
+        </div>
+
+        <div id="postListing" class="panel">
+          <h2>Post Gadget to MarketPlace</h2>
+          <form id="postListingForm" class="form-stack">
+            <label>Retailer (email)
+              <input id="plRetailer" type="email">
+            </label>
+
+            <label>Title
+              <input id="plTitle" type="text" placeholder="e.g., iPhone X 64GB - Good condition">
+            </label>
+
+            <label>Price (N)
+              <input id="plPrice" type="number">
+            </label>
+
+            <label>Image URL
+              <input id="plImage" type="text" placeholder="images/sample-phone1.jpg">
+            </label>
+
+            <label>Description
+              <textarea id="plDesc" rows="4"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">post Listing</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="myGadgets" class="panel">
+          <h2>My Gadgets</h2>
+          <div id="myGadgetsList" class="cards"></div>
+        </div>
+
+        <div id="messages" class="panel">
+          <h2>Messages/Reports</h2>
+          <div id="reportsList" class="cards"></div>
+        </div>
+      </section>
+    </main>
+
+     <footer class="site-footer">
+      <div>&copy 2025 GadgetProof</div>
+    </footer>
+    <script src="script.js"></script>  
+ </body>
+</html>

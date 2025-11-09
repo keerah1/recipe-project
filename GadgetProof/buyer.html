@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Buyer - GadgetProof</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="logo">Gadget<span>Proof</span></a>
+      </div>
+
+      <nav id="mainNav" class="nav-right">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="marketplace.html" class="nav-link">Market Place</a>
+        <a href="verify.html" class="nav-link">Verify</a>
+        <a href="about-contact.html" class="nav-link">About</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <button class="hamburger" id="hamburgerBtn3" aria-label="menu">&#9776</button>
+      </nav>
+    </header>
+
+    <main class="centered-page">
+      <section class="form-card">
+        <h2>Buyer Registration</h2>
+        <p>Create your buyer account so retailers can register gadgets to you or you can flag lost devices.</p>
+
+        <form id="buyerForm" class="form-stack">
+  
+          <label>Full Name
+            <input type="text" id="bName" required placeholder="Your full name">
+          </label>
+
+          <label>Phone Number
+            <input type="tel" id="bPhone" required placeholder="+234...">
+          </label>
+
+          <label>Email
+            <input type="email" id="bEmail" required placeholder="your@example.com">
+          </label>
+
+           <div form-actions>
+            <button type="submit" class="btn btn-primary">Submit Registration</button>
+            <a href="dashboard.html" class="btn btn-outline">GO to Dashboard (demo)</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>&copy 2025 GadgetProof</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+          

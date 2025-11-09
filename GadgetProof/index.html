@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetProof - home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="logo">Gadget<span>Proof</span></a>
+      </div>
+
+      <nav id="mainNav" class="nav-right">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="marketplace.html" class="nav-link">Market Place</a>
+        <a href="verify.html" class="nav-link">Verify</a>
+        <a href="about-contact.html" class="nav-link">About</a>
+
+        <div class="dropdown-nav">
+          <button class="btn-outline btn  dropbtn" id="getStartedBtn">Get Started &#9662</button>
+          <div class="dropdown-panel" id="getStartedPanel">
+            <a href="retailer.html" class="dropdown-item" >Retailer</a>
+            <a href="buyer.html" class="dropdown-item" >Buyer</a>
+          </div>
+        </div>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="menu">&#9776</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <h1 class="hero-title">Protect What's Yours.</h1>
+          <p class="hero-sub">Register gadgets,verify receipts and buy from only verified retailers - all in one place.</p>
+          <div class="hero-ctas">
+            <div class="dropdown-cta">
+              <button class="btn btn-primary" id="heroGetStarted">Get Started &#9662</button>
+              <div class="dropdown-panel" id="heroGetStartedPanel">
+                <a href="retailer.html" class="dropdown-item" >Retailer</a>
+                <a href="buyer.html" class="dropdown-item" >Buyer</a>
+              </div>
+            </div>
+            <a href="verify.html" class="btn btn-outline">Verify a Gadget</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-it-works">
+        <h2>How GadgetProof Works</h2>
+        <div class="steps">
+          <article class="step">
+            <img src="images/retailer.jpg" alt="Retailer registering" class="step-img">
+            <h3>Retailer Registers Sale</h3>
+            <p>Verified retailers register gadgets and generate secure digital receipts for buyers.</p>
+          </article>
+
+          <article class="step">
+            <img src="images/buyer.jpg" alt="Buyer receives gadget" class="step-img">
+            <h3>Buyer Automatically Registered</h3>
+            <p>Buyers are auto-registered after purchase and can mange their gadgets on the platform.</p>
+          </article>
+
+          <article class="step">
+            <img src="images/security.jpg" alt="Security" class="step-img">
+            <h3>Verify & Flag</h3>
+            <p>Buyers can verify a gadget's status or flag it as stolen. Retailers are accountable</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="marketplace-teaser">
+        <h2>Verified Gadgets - Trusted Seller</h2>
+        <p>Browse verified retailer posts or list youy gadget as a verified seller(coming soon - demo listings below).</p>
+
+        <div id="sampleListings" class="cards">
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" s>
+      <div>&copy 2025 GadgetProof</div>
+      <div class="footer-links">
+        <a href="about-contact.html">About</a>
+        <a href="about-contact.html">Contact</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

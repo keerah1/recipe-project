@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace- GadgetProof</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="logo">Gadget<span>Proof</span></a>
+      </div>
+
+      <nav id="mainNav" class="nav-right">
+        <a href="index.html" class="nav-link ">Home</a>
+        <a href="marketplace.html" class="nav-link active">Market Place</a>
+        <a href="verify.html" class="nav-link ">Verify</a>
+        <a href="about-contact.html" class="nav-link">About</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <button class="hamburger" id="hamburgerBtn5" aria-label="menu">&#9776</button>
+      </nav>
+    </header>
+    <main class="page-container">
+      <h1>What Are You Buying?</h1>
+      <section class="filter-bar">
+        <input id="searchInput" type="search" placeholder="search brand, model or retailer...">
+        <select id="filterBudget">
+          <option value="">All prices</option>
+          <option value="0-100000">under 100k</option>
+          <option value="100000-500000">100k-500k</option>
+          <option value="500000-1000000">500k-1M</option>
+          <option value="1000000=999999999">1M+</option>
+        </select>
+        <label class="checkbox-inline"> <input type="checkbox" id="onlyVerified"> Verified retailers only.</label>
+        <button class="btn btn-primary" id="applyFilters">Apply</button>
+      </section>
+
+      <section id="listings" class="cards page-grid">
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>&copy 2025 GadgetProof</div>
+    </footer>
+
+     <script src="script.js"></script>
+ </body>
+</html>

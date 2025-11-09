@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice</title>
+  </head>
+  <body>
+     <header class="head">
+      <p>EcoRide</p>
+      <nav>
+        <ul>
+          <li><a href="#">Products &#9662</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Technology</a></li>
+        </ul>
+      </nav>
+      <div class="h-button">
+        <button class="b-2">Book a Ride</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+          <h1>The Future of <SPAN class="hero-span">Driving</SPAN> Starts Here. </h1>
+          <div class="hero-content">
+            <p>EcoRide is shaping a new era of mobility with fully electric cars designed for performance, comfort, and sustainability - built to power Africa's roads into the future. </p>
+           <div class="hero-buttons">
+             <button class="b-2">Book a Test Drive</button>
+             <button class="b-1">Explore Models</button>
+           </div>
+         </div>
+          
+      
+      </section>
+
+    </main>
+   
+  </body>
+
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    .head{
+      display: flex;
+      background-color:white;
+      justify-content: space-around;
+      align-items: center;
+      color:black;
+      top: 0;
+      width: 100%;
+      border-bottom: solid;
+      border-width: 1px;
+      border-color:rgb(240, 232, 232) ;
+    }
+    .head p{
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+    nav ul{
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    nav ul li a{
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      transition: 0.15s;
+    }
+    nav ul li a:hover{
+      color: gray;
+    }
+    .head button:hover{
+      background-color: black;
+    }
+    
+    .b-2{
+      background-color: black;
+      color: white;
+      border-radius: 5px;
+      padding:8px ;
+      cursor: pointer;
+    }
+  
+    .hero{
+      text-align:center;
+      padding: 30px;
+      height: 100vh;
+      
+      
+
+    }
+      .hero-content{
+        justify-content:center;
+        align-items:center;
+
+      }
+       
+  
+    .hero-span{
+      color: rgb(125, 223, 248);
+    }
+    .hero-buttons{
+      padding: 5px;
+    }
+    .b-1{
+       background-color: white;
+      color: black;
+      border-radius: 5px;
+      padding:9px ;
+      cursor: pointer;
+      border: 1px solid gray;
+      margin-left: 10px;
+
+    }
+    
+  </style>
+  
+</html>

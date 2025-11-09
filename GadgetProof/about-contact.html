@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Contact- GadgetProof</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+  <body>
+    <header class="navbar">
+      <div class="nav-left">
+        <a href="index.html" class="logo">Gadget<span>Proof</span></a>
+      </div>
+
+      <nav id="mainNav" class="nav-right">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="marketplace.html" class="nav-link">Market Place</a>
+        <a href="verify.html" class="nav-link">Verify</a>
+        <a href="about-contact.html" class="nav-link active">About</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <button class="hamburger" id="hamburgerBtn7" aria-label="menu">&#9776</button>
+      </nav>
+    </header>
+
+    <main class="page-container">
+      <section class="about-hero">
+         <div class="about-inner">
+           <h1>About GadgetProof</h1>
+           <img src="images/about1jpg.jpg">
+           <P>GadgetProof is a platform that links gadgets, rreceipts and verified retailers - making gadget ownership
+            verifiable and safer in Nigeria.
+           </P>
+          </div>
+      </section>
+
+      <section class="about-columns">
+        <div class="god-abeg">
+          <div class="col" id="wo">
+          <h3>Our Mission</h3>
+          <img src="images/about 2jpg.jpg">
+          <p>TO reduce theft, fraud, and scam by creating a traceable digitalreceipt and verified retailer
+             ecosystem for gadgets.</p>
+       </div>
+
+         <div class="col" id="omo">
+           <h3>Contact Us</h3>
+           <img src="images/contactjpg.jpg">
+           <p>If you have any question or want to join as a retailer, reach us:</p>
+           <ul>
+            <li>Email: support@gadgetproof.test (demo)</li>
+            <li>Phone: +234 800 000 0000 (demo)</li>
+           </ul>
+         </div>
+        </div>
+        
+
+        
+       
+          <h4>Send a Message</h4>
+          <form id="contactForm" class="form-stack">
+            <label>Name:
+              <input id="cName" type="text" required>
+            </label>
+
+             <label>Email:
+              <input id="cEmail" type="email" required>
+            </label>
+
+            <label>Message:
+              <textarea id="cMsg" rows="4" required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+          </form>
+      </section>
+    </main>
+
+     <footer class="site-footer">
+      <div>&copy 2025 GadgetProof</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
